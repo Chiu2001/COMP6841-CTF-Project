@@ -39,7 +39,17 @@ ctf-challenges/
 │       ├── solve.py
 │       └── SOLUTION.md
 │
-├── challenge-3-sql-injection/         🚧 To do (Day 4)
+├── challenge-3-sql-injection/          ✅ Completed (Day 4)
+│   ├── README.md
+│   ├── challenge/
+│   │   ├── app.py
+│   │   ├── init_db.py
+│   │   ├── requirements.txt
+│   │   └── check_flag.py
+│   └── solution/
+│       ├── solve.py
+│       └── SOLUTION.md
+│
 ├── challenge-4-osint/                 🚧 To do (Day 5)
 │
 └── docs/                              (optional) diagrams, project overview, etc.
@@ -63,7 +73,7 @@ Every challenge folder follows the same structure for consistency:
 |---|------|-------|------------|--------|
 | 1 | [Classical Cipher](./challenge-1-classical-cipher) | Cryptography (Vigenère) | ⭐ Beginner | ✅ Done |
 | 2 | [Password Cracking](./challenge-2-password-cracking) | Password Security | ⭐ Beginner | ✅ Done |
-| 3 | SQL Injection | Web Application Security | ⭐ Beginner | 🚧 To do |
+| 3 | [SQL Injection](./challenge-3-sql-injection) | Web Application Security | ⭐ Beginner | ✅ Done |
 | 4 | OSINT | Information Gathering | ⭐ Beginner | 🚧 To do |
 
 ## Development Timeline (7-Day Plan)
