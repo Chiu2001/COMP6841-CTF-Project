@@ -28,7 +28,17 @@ ctf-challenges/
 │       ├── ciphertext_output.txt
 │       └── SOLUTION.md                <- full walkthrough + security analysis + reflection
 │
-├── challenge-2-password-cracking/     🚧 To do (Day 3)
+├── challenge-2-password-cracking/     ✅ Completed (Day 3)
+│   ├── README.md
+│   ├── challenge/
+│   │   ├── leaked_hash.txt
+│   │   ├── crack_password.py
+│   │   └── check_flag.py
+│   └── solution/
+│       ├── generate_challenge.py
+│       ├── solve.py
+│       └── SOLUTION.md
+│
 ├── challenge-3-sql-injection/         🚧 To do (Day 4)
 ├── challenge-4-osint/                 🚧 To do (Day 5)
 │
@@ -52,7 +62,7 @@ Every challenge folder follows the same structure for consistency:
 | # | Name | Topic | Difficulty | Status |
 |---|------|-------|------------|--------|
 | 1 | [Classical Cipher](./challenge-1-classical-cipher) | Cryptography (Vigenère) | ⭐ Beginner | ✅ Done |
-| 2 | Password Cracking | Password Security | ⭐ Beginner | 🚧 In progress |
+| 2 | [Password Cracking](./challenge-2-password-cracking) | Password Security | ⭐ Beginner | ✅ Done |
 | 3 | SQL Injection | Web Application Security | ⭐ Beginner | 🚧 To do |
 | 4 | OSINT | Information Gathering | ⭐ Beginner | 🚧 To do |
 

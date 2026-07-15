@@ -1,0 +1,2 @@
+username:alice
+password_hash:d5c0607301ad5d5c1528962a83992ac8
