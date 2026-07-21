@@ -1,0 +1,38 @@
+======================================
+  Public posts by "Alex Rivera"
+  (scraped from a public social feed)
+======================================
+
+[Post 1 - 3 months ago]
+Just started as a backend dev at a new company! So excited for this
+next chapter 🎉 #newjob #softwareengineer
+
+[Post 2 - 2 months ago]
+Coffee at my desk > coffee anywhere else. Change my mind.
+
+[Post 3 - 3 weeks ago]
+Finally convinced the office manager to get me a standing desk.
+WFH people don't know what they're missing lol
+
+[Post 4 - 1 week ago]
+New standing desk setup!! Loving the new office setup #worklife
+[attached: office_photo.jpg]
+
+[Post 5 - 2 days ago]
+Can't believe how much stuff people give away without realising it
+in their posts online. Reminder to myself: be more careful about
+what I share... 👀
+
+======================================
+Investigator notes
+======================================
+Alex doesn't share their address, phone number, or workplace name
+directly in any post. However, Post 4 has an image attachment.
+Photos taken with phones and cameras often carry hidden metadata
+(EXIF data) that isn't visible in the image itself but is stored
+inside the file - things like the device used, software used to
+edit it, timestamps, GPS coordinates, and sometimes comments left
+by whoever last touched the file.
+
+Your task: analyse office_photo.jpg and see what Alex accidentally
+left behind.
